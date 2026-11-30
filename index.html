@@ -19,9 +19,10 @@
   <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
     <div class="max-w-5xl mx-auto px-6 py-3.5 flex items-center justify-between">
       <a href="#" class="font-semibold text-slate-900 tracking-tight">Muhammad Hasnain</a>
-      <nav class="flex items-center gap-6 text-sm font-medium text-slate-600">
+      <nav class="flex items-center gap-5 sm:gap-6 text-sm font-medium text-slate-600">
         <a href="#research" class="hover:text-blue-700 transition">FYP &amp; Figures</a>
-        <a href="#experience" class="hover:text-blue-700 transition">Teaching &amp; Experience</a>
+        <a href="#experience" class="hover:text-blue-700 transition">Experience</a>
+        <a href="#achievements" class="hover:text-blue-700 transition">Achievements</a>
         <a href="#education" class="hover:text-blue-700 transition">Education</a>
         <a href="./assets/Muhammad Hasnain EE CV.pdf" target="_blank" class="px-3 py-1.5 rounded-md bg-slate-900 text-white hover:bg-blue-800 transition">
           Download CV
@@ -35,8 +36,8 @@
     <!-- Hero / Bio -->
     <section class="flex flex-col-reverse md:flex-row md:items-start justify-between gap-8">
       <div class="space-y-5 max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-xs font-medium">
-          Prospective PhD Applicant &bull; Fall 2027 Intake &bull; Power Electronics &amp; Control Systems
+        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-xs font-medium">
+          Research Interests: Microgrid Stability &bull; Nonlinear &amp; Intelligent Control &bull; Power Electronics &bull; Renewable Integration
         </div>
         <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
           Muhammad Hasnain
@@ -72,12 +73,12 @@
         </div>
       </div>
 
-      <!-- Profile Photo -->
+      <!-- Profile Photo (object-top keeps head and top of hair framed cleanly) -->
       <div class="shrink-0 self-start">
         <img
           src="./assets/assetsprofile.jpg"
           alt="Muhammad Hasnain portrait"
-          class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl object-cover border border-slate-200 shadow-sm bg-white"
+          class="w-32 h-36 sm:w-36 sm:h-40 rounded-2xl object-cover object-top border border-slate-200 shadow-sm bg-white"
         />
       </div>
     </section>
@@ -87,7 +88,7 @@
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
           <h2 class="text-2xl font-bold text-slate-900">Final Year Project &amp; Simulation Figures</h2>
-          <p class="text-sm text-slate-500 mt-1">Click any diagram or waveform to view full resolution during interviews.</p>
+          <p class="text-sm text-slate-500 mt-1">Click any diagram or waveform to view full resolution.</p>
         </div>
         <span class="text-xs font-medium px-2.5 py-1 rounded bg-blue-50 text-blue-800 border border-blue-200 w-fit">
           MATLAB / Simulink &bull; 2026
@@ -200,6 +201,67 @@
             Trained in scientific research methods, structured technical manuscript writing, and result visualization using GraphPad Prism.
           </p>
         </div>
+      </div>
+    </section>
+
+    <!-- International Achievements & Certificates (Image View) -->
+    <section id="achievements" class="space-y-6 border-t border-slate-200 pt-12">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900">International Achievements &amp; Certificates</h2>
+          <p class="text-sm text-slate-500 mt-1">Click any certificate to view full size with issuance details and timestamps.</p>
+        </div>
+        <span class="text-xs font-medium px-2.5 py-1 rounded bg-blue-50 text-blue-800 border border-blue-200 w-fit">
+          Global Competitions &bull; 2026
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- NASA Space Apps Certificate -->
+        <figure class="group rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col">
+          <div class="aspect-[16/10] bg-slate-50 flex items-center justify-center overflow-hidden border-b border-slate-200 cursor-zoom-in" onclick="openLightbox('./assets/nasa-space-apps-certificate.png', 'NASA Space Apps Challenge Certificate — AstroGuardian-AI (2026)')">
+            <img
+              src="./assets/nasa-space-apps-certificate.png"
+              alt="NASA Space Apps Challenge Certificate"
+              class="w-full h-full object-contain p-3 group-hover:scale-[1.02] transition duration-200"
+            />
+          </div>
+          <figcaption class="p-4 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <strong class="text-sm text-slate-900">NASA Space Apps Challenge — AstroGuardian-AI</strong>
+              <span class="text-xs font-medium text-blue-700 shrink-0">Nov 2026</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              International hackathon participation certificate for building a FastAPI and React risk-detection and telemetry dashboard aligned with NASA HRP guidelines and solar radiation data.
+            </p>
+            <p class="text-[11px] text-slate-400">
+              Date / Timestamp: November 2026 (International Hackathon Cycle)
+            </p>
+          </figcaption>
+        </figure>
+
+        <!-- Additional Achievement Slot (Duplicate this card for more certificates) -->
+        <figure class="group rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col">
+          <div class="aspect-[16/10] bg-slate-50 flex items-center justify-center overflow-hidden border-b border-slate-200 cursor-zoom-in" onclick="openLightbox('./assets/achievement-2.png', 'International Competition / Program Certificate — Add Title & Timestamp')">
+            <img
+              src="./assets/Scientific-writing-intern.png"
+              alt="Additional International Achievement Certificate"
+              class="w-full h-full object-contain p-3 group-hover:scale-[1.02] transition duration-200"
+            />
+          </div>
+          <figcaption class="p-4 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <strong class="text-sm text-slate-900">Add Next Certificate / Award Title</strong>
+              <span class="text-xs font-medium text-blue-700 shrink-0">Month Year</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Brief one-sentence summary of the international challenge, program, or award and your contribution.
+            </p>
+            <p class="text-[11px] text-slate-400">
+              Date / Timestamp: Add exact date or event timestamp
+            </p>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
