@@ -180,15 +180,28 @@
       <h2 class="text-2xl font-bold text-slate-900">Teaching &amp; Research Experience</h2>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5 items-start">
-        <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-2 shadow-sm">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Teaching Leadership</span>
-            <span class="text-xs text-slate-400">Oct &ndash; Nov 2026</span>
+        <div class="group bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+          <!-- Stanford Recognition of Teaching Service Certificate Above Teaching Role -->
+          <div
+            class="aspect-[16/10] bg-slate-50 flex items-center justify-center overflow-hidden border-b border-slate-200 cursor-zoom-in"
+            onclick="openLightbox('./assets/Muhammad Hasnain, Recognition of Teaching Service.png', 'Stanford Engineering — Recognition of Teaching Service: Probability for AI (Oct 12 – Nov 23, 2026 • Record ID: 9dhr3a)')"
+          >
+            <img
+              src="./assets/Muhammad Hasnain, Recognition of Teaching Service.png"
+              alt="Stanford Engineering Recognition of Teaching Service Certificate"
+              class="w-full h-full object-contain p-3 group-hover:scale-[1.02] transition duration-200"
+            />
           </div>
-          <h3 class="font-semibold text-slate-900">Section Leader (PAI) — Stanford Code in Place</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Selected from a competitive global applicant pool to lead interactive sections on probabilistic reasoning in AI and mentor a cohort of 20 international students.
-          </p>
+          <div class="p-5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Teaching Leadership</span>
+              <span class="text-xs text-slate-400">Oct 12 &ndash; Nov 23, 2026</span>
+            </div>
+            <h3 class="font-semibold text-slate-900">Section Leader (PAI) — Stanford Engineering</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Served as a volunteer section leader for Stanford Engineering's Probability for AI (based on CS109), leading weekly small-group live coding sections on core probability and mentoring international learners.
+            </p>
+          </div>
         </div>
 
         <div class="group bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
@@ -225,6 +238,29 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 0. Stanford Engineering Recognition of Teaching Service -->
+        <figure class="group rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col">
+          <div class="aspect-[16/10] bg-slate-50 flex items-center justify-center overflow-hidden border-b border-slate-200 cursor-zoom-in" onclick="openLightbox('./assets/Muhammad Hasnain, Recognition of Teaching Service.png', 'Stanford Engineering — Recognition of Teaching Service: Probability for AI (Issued Dec 1, 2026 • Record ID: 9dhr3a)')">
+            <img
+              src="./assets/Muhammad Hasnain, Recognition of Teaching Service.png"
+              alt="Stanford Engineering Recognition of Teaching Service Certificate"
+              class="w-full h-full object-contain p-3 group-hover:scale-[1.02] transition duration-200"
+            />
+          </div>
+          <figcaption class="p-4 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <strong class="text-sm text-slate-900">Recognition of Teaching Service (PAI) — Stanford Engineering</strong>
+              <span class="text-xs font-medium text-blue-700 shrink-0">Dec 1, 2026</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Recognized for serving as a volunteer section leader for Probability for AI (Oct 12 &ndash; Nov 23, 2026), leading weekly small-group live coding sessions across teaching, communication, and core probability.
+            </p>
+            <p class="text-[11px] text-slate-400">
+              Issued: December 1, 2026 &bull; <a href="https://pai.stanford.edu/pai1/certificate/9dhr3a" target="_blank" rel="noopener" class="text-blue-700 hover:underline">Verify Credential</a>
+            </p>
+          </figcaption>
+        </figure>
+
         <!-- 1. NASA Space Apps Certificate -->
         <figure class="group rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col">
           <div class="aspect-[16/10] bg-slate-50 flex items-center justify-center overflow-hidden border-b border-slate-200 cursor-zoom-in" onclick="openLightbox('./assets/nasa-space-apps-certificate.png', 'NASA Space Apps Challenge Certificate — Galactic Problem Solver (AstroGuardian-AI)')">
